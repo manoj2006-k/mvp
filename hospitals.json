@@ -1,0 +1,23 @@
+[
+  {
+    "name": "City Cardiology Hospital",
+    "specialization": "cardiology",
+    "available_beds": 5,
+    "distance_min": 8,
+    "phone": "9876543210"
+  },
+  {
+    "name": "Metro Burn Center",
+    "specialization": "burn",
+    "available_beds": 3,
+    "distance_min": 12,
+    "phone": "9876543211"
+  },
+  {
+    "name": "General Hospital",
+    "specialization": "general",
+    "available_beds": 7,
+    "distance_min": 6,
+    "phone": "9876543212"
+  }
+]
